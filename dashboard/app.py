@@ -4,7 +4,7 @@ Run::
 
     python dashboard/app.py
 
-Then open http://127.0.0.1:8050. Pick the construction methods, rebalance
+Then open http://127.0.0.1:8010. Pick the construction methods, rebalance
 frequency, covariance estimator and transaction-cost level, and the app reruns
 the walk-forward backtest live and shows equity, drawdown, a metrics table, the
 latest allocation and its risk decomposition.
@@ -188,4 +188,4 @@ def update(methods, rebalance, cov, cost, lookback):
 
 
 if __name__ == "__main__":
-    app.run(debug=False, port=8050)
+    app.run(debug=False, port=8010)

@@ -113,7 +113,7 @@ python scripts/run_backtest.py --start 2008-01-01 --rebalance M --cost-bps 10
 Interactive dashboard (select methods, rebalance frequency, covariance estimator, costs):
 
 ```bash
-python dashboard/app.py        # http://127.0.0.1:8050
+python dashboard/app.py        # http://127.0.0.1:8010
 ```
 
 ## Tests
