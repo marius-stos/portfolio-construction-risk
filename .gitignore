@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# data cache (regenerated from yfinance)
+output/prices.csv
+output/*.parquet

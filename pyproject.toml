@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio-risk"
+version = "0.1.0"
+description = "Portfolio construction and risk management: covariance estimation, optimizers (risk parity, HRP, Black-Litterman), walk-forward backtest and dashboard."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Marius Stos" }]
+keywords = ["quant", "portfolio-optimization", "risk-parity", "hrp", "black-litterman", "backtest"]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "scikit-learn>=1.2",
+    "matplotlib>=3.7",
+    "yfinance>=0.2",
+]
+
+[project.optional-dependencies]
+dashboard = ["dash>=2.14", "plotly>=5.18"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["portfolio_risk*"]
+
+[tool.pytest.ini_options]
+filterwarnings = ["ignore"]
